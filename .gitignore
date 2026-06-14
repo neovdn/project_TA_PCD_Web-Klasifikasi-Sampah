@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual Environment
+venv/
+.venv/
+env/
+backend/venv/
+
+# Node.js
+node_modules/
+frontend/node_modules/
+
+# Environment Variables
+.env
+
+# TensorBoard & Training Results
+results/
+logs/
+runs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
